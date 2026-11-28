@@ -4234,6 +4234,14 @@ http://myultratv.com:8080/live/961242461tv/5x3r84x/543.ts
 http://myultratv.com:8080/live/961242461tv/5x3r84x/544.ts
 <============================= SONY SPORT=======================>
 
+#EXTINF:-1 group-title="Premium Sport"  tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSFyqV9VZUL-Z2mbhQMAz0M7J25D5m7KElW86FROX7PQ&s=10",SONY SPORTS 1
+http://gvisiontv2.channell.my.id/ch/in/sony.php/.m3u8?id=162
+
+#EXTINF:-1 group-title="Premium Sport"  tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi1gnQndipVVzLEAlN4Z9kZXM-9AkfJujhVkjUug_Xqg&s=10",SONY SPORTS 2
+http://gvisiontv2.channell.my.id/ch/in/sony.php/.m3u8?id=891
+
+#EXTINF:-1 tvg-id="SonySportsTen5.in@HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBCiY50VcT8dLmm2ubr2y1ZNeVqLQ2tmLrGe2JT7npRg&s=10" group-title="Premium Sport"  ,SONY SPORTS 5
+http://gvisiontv2.channell.my.id/ch/in/sony.php/.m3u8?id=155
 
 <==========================SPORT TV & SK<=========================>
 
